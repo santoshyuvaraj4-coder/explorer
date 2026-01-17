@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Where Can I Go Right Now?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>🌍 Where Can I Go Right Now?</h1>
+  <p class="tagline">Don’t waste your free time.</p>
+
+  <div class="controls">
+    <label>
+      Available Time (minutes)
+      <input type="number" id="time" value="90" />
+    </label>
+
+    <label>
+      Transport
+      <select id="transport">
+        <option value="walk">Walk</option>
+        <option value="bike">Bike</option>
+        <option value="car">Car</option>
+      </select>
+    </label>
+
+    <label>
+      Mood
+      <select id="mood">
+        <option value="peaceful">Peaceful</option>
+        <option value="fun">Fun</option>
+        <option value="alone">Alone</option>
+        <option value="friends">With Friends</option>
+      </select>
+    </label>
+
+    <button onclick="explore()">Explore</button>
+  </div>
+
+  <div id="results"></div>
+
+  <!-- ORDER MATTERS -->
+  <script src="places.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
